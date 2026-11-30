@@ -29,6 +29,7 @@
     <import index="xlxw" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.math(JDK/)" />
     <import index="q8go" ref="r:f954cc73-8e40-437a-bf27-338da2cde5dc(org.itemis.phydev.interpreter.util)" />
     <import index="pbu6" ref="r:83e946de-2a7f-4a4c-b3c9-4f671aa7f2db(org.iets3.core.expr.base.behavior)" />
+    <import index="lzb2" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui(MPS.IDEA/)" />
     <import index="71xd" ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61/java:jetbrains.mps.ide.tools(MPS.Platform/)" implicit="true" />
     <import index="tprs" ref="r:00000000-0000-4000-0000-011c895904a4(jetbrains.mps.ide.actions)" implicit="true" />
     <import index="go45" ref="r:3b1df3bc-09e5-4259-ad74-e2614cc7ec91(org.itemis.world2d.behavior)" implicit="true" />
@@ -1229,17 +1230,79 @@
             </node>
             <node concept="liA8E" id="6KOiXOpxRv_" role="2OqNvi">
               <ref role="37wK5l" to="dxuu:~JComponent.setBackground(java.awt.Color)" resolve="setBackground" />
-              <node concept="2ShNRf" id="6KOiXOpxRDn" role="37wK5m">
-                <node concept="1pGfFk" id="6KOiXOpxSgV" role="2ShVmc">
-                  <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
-                  <node concept="3cmrfG" id="6KOiXOpxSo7" role="37wK5m">
-                    <property role="3cmrfH" value="250" />
+              <node concept="2ShNRf" id="5zT1T6XTlJP" role="37wK5m">
+                <node concept="1pGfFk" id="5zT1T6XTlJQ" role="2ShVmc">
+                  <ref role="37wK5l" to="lzb2:~JBColor.&lt;init&gt;(java.awt.Color,java.awt.Color)" resolve="JBColor" />
+                  <node concept="2ShNRf" id="5zT1T6XTlJR" role="37wK5m">
+                    <node concept="1pGfFk" id="5zT1T6XTlJS" role="2ShVmc">
+                      <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
+                      <node concept="3cmrfG" id="5zT1T6XTlJT" role="37wK5m">
+                        <property role="3cmrfH" value="250" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTlJU" role="37wK5m">
+                        <property role="3cmrfH" value="250" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTlJV" role="37wK5m">
+                        <property role="3cmrfH" value="220" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="3cmrfG" id="6KOiXOpxSpD" role="37wK5m">
-                    <property role="3cmrfH" value="250" />
+                  <node concept="2ShNRf" id="5zT1T6XTlJW" role="37wK5m">
+                    <node concept="1pGfFk" id="5zT1T6XTlJX" role="2ShVmc">
+                      <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
+                      <node concept="3cmrfG" id="5zT1T6XTlJY" role="37wK5m">
+                        <property role="3cmrfH" value="43" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTlJZ" role="37wK5m">
+                        <property role="3cmrfH" value="45" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTlK0" role="37wK5m">
+                        <property role="3cmrfH" value="48" />
+                      </node>
+                    </node>
                   </node>
-                  <node concept="3cmrfG" id="6KOiXOpxSF9" role="37wK5m">
-                    <property role="3cmrfH" value="220" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="5zT1T6XTokL" role="3cqZAp">
+          <node concept="2OqwBi" id="5zT1T6XTokM" role="3clFbG">
+            <node concept="37vLTw" id="5zT1T6XTokN" role="2Oq$k0">
+              <ref role="3cqZAo" node="6KOiXOpxNnR" resolve="panel" />
+            </node>
+            <node concept="liA8E" id="5zT1T6XTokO" role="2OqNvi">
+              <ref role="37wK5l" to="dxuu:~JComponent.setForeground(java.awt.Color)" resolve="setForeground" />
+              <node concept="2ShNRf" id="5zT1T6XTokP" role="37wK5m">
+                <node concept="1pGfFk" id="5zT1T6XTokQ" role="2ShVmc">
+                  <ref role="37wK5l" to="lzb2:~JBColor.&lt;init&gt;(java.awt.Color,java.awt.Color)" resolve="JBColor" />
+                  <node concept="2ShNRf" id="5zT1T6XTokR" role="37wK5m">
+                    <node concept="1pGfFk" id="5zT1T6XTokS" role="2ShVmc">
+                      <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
+                      <node concept="3cmrfG" id="5zT1T6XTokT" role="37wK5m">
+                        <property role="3cmrfH" value="40" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTokU" role="37wK5m">
+                        <property role="3cmrfH" value="40" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTokV" role="37wK5m">
+                        <property role="3cmrfH" value="60" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="2ShNRf" id="5zT1T6XTokW" role="37wK5m">
+                    <node concept="1pGfFk" id="5zT1T6XTokX" role="2ShVmc">
+                      <ref role="37wK5l" to="z60i:~Color.&lt;init&gt;(int,int,int)" resolve="Color" />
+                      <node concept="3cmrfG" id="5zT1T6XTokY" role="37wK5m">
+                        <property role="3cmrfH" value="220" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTokZ" role="37wK5m">
+                        <property role="3cmrfH" value="220" />
+                      </node>
+                      <node concept="3cmrfG" id="5zT1T6XTol0" role="37wK5m">
+                        <property role="3cmrfH" value="225" />
+                      </node>
+                    </node>
                   </node>
                 </node>
               </node>
